@@ -215,6 +215,7 @@
       "dependencies": {},
       "url": "https://packages.unity.com"
     },
+<<<<<<< HEAD
     "com.unity.services.analytics": {
       "version": "6.3.0",
       "depth": 1,
@@ -254,10 +255,12 @@
       "dependencies": {},
       "url": "https://packages.unity.com"
     },
+=======
+>>>>>>> a96363b8820a321fe4c319314bb1a5e7f27deec7
     "com.unity.shadergraph": {
       "version": "17.0.4",
       "depth": 1,
-      "source": "builtin",
+      "source": "registry",
       "dependencies": {
         "com.unity.render-pipelines.core": "17.0.4",
         "com.unity.searcher": "4.9.3"
